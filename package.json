@@ -20,10 +20,10 @@
     "clsx": "2.1.1",
     "framer-motion": "12.43.0",
     "lucide-react": "0.577.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.1"
+    "tailwind-merge": "3.7.3"
   },
   "overrides": {
     "@babel/core": "7.29.7",
@@ -41,10 +41,10 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "4.1.12",
     "babel-plugin-react-compiler": "1.0.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "jsdom": "27.4.0",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
