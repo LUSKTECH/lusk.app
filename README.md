@@ -100,7 +100,7 @@ npx vercel link
 
 ### Code Quality
 
-- `SONAR_TOKEN` - SonarQube/SonarCloud token ([Sign up free](https://sonarcloud.io/))
+- SonarQube Cloud: No secret needed: CI uses [secretless (OIDC) analysis](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/ci-based-analysis/github-actions-for-sonarcloud/secretless-github), enabled per SonarQube Cloud organization.
 
 ### Error Tracking (Optional)
 
